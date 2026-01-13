@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="{{title}}">
+    <meta property="og:description" content="{{description}}">
+    <meta property="og:image" content="{{image_url}}">
+    <meta property="og:url" content="{{article_url}}">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>{{title}} | Venezuela News</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Venezuela <span>News</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#politica">Política</a></li>
+                    <li><a href="../index.html#economia">Economía</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <article class="full-article">
+            <h1>{{title}}</h1>
+            
+            <div class="meta">
+                <span class="category-badge {{category_class}}">{{category}}</span>
+                <span>📅 {{date}}</span>
+                <span>🇻🇪 {{country}}</span>
+            </div>
+
+            <img src="{{image_url}}" alt="{{title}}">
+
+            <div class="content">
+                {{content}}
+            </div>
+
+            <footer>
+                <p><strong>Fuente original:</strong> <a href="{{source_url}}" target="_blank">{{source}}</a></p>
+                
+                <div class="share-buttons">
+                    <a href="https://twitter.com/intent/tweet?url={{article_url}}&text={{title}}" target="_blank" class="share-btn twitter">
+                        🐦 Twitter
+                    </a>
+                    <a href="https://www.facebook.com/sharer/sharer.php?u={{article_url}}" target="_blank" class="share-btn facebook">
+                        📘 Facebook
+                    </a>
+                    <a href="https://wa.me/?text={{title}} {{article_url}}" target="_blank" class="share-btn whatsapp">
+                        💬 WhatsApp
+                    </a>
+                </div>
+            </footer>
+        </article>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Venezuela News. Todas las noticias son agregadas de fuentes públicas.</p>
+        </div>
+    </footer>
+</body>
+</html>
